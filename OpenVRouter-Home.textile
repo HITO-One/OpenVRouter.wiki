@@ -1,6 +1,6 @@
-# Welcome to the openvrouter wiki!
+# Welcome to the OpenVRouter wiki!
 
-openvrouter is python project, based on openvswitch. It programes openvswitch flow table to support more advanced feature, and provide a cli.
+OpenVRouter is python project, based on OpenVSwitch. It programes OpenVSwitchflow table to support more advanced feature, and provide a cli.
 
 ## base feature
 lay 2 forwarding
