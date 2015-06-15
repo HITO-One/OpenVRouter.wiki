@@ -3,7 +3,7 @@
 OpenVRouter is python project, based on OpenVSwitch. It programes OpenVSwitchflow table to support more advanced feature, and provide a cli.
 
 ## base feature
-lay 2 forwarding
+lay 2 forwarding\n
 lay 3 forwarding
 1:1 nat for floating ip
 ingress acl
